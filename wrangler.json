@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "kakeru-app",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "584820b9-7635-4372-ad59-876335c7eedb",
+			"database_name": "kakeru-db"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
